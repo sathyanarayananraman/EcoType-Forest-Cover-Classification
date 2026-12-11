@@ -3,6 +3,7 @@
 ## 📌 Overview
 
 EcoType is a machine learning project designed to predict forest cover types based on cartographic and environmental features such as elevation, slope, soil type, and wilderness area. The solution helps automate forest classification to support environmental monitoring, forestry management, ecological research, and land-use planning.
+👉🏻 App Link : https://forest-prediction.streamlit.app/
 
 ---
 
